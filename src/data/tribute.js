@@ -95,6 +95,16 @@ export const mothers = [
     reverse: true,
     message: `You spread warmth, care, and positivity wherever you go. Being a mother is never easy, yet you handle every responsibility with grace and strength. Thank you for being such a wonderful mother and human being.`,
   },
+  {
+    id: "saloni",
+    label: "FOR DIDI",
+    title: "Saloni Didi — A Sister and a Second Mother",
+    heart: true,
+    image: "/images/saloni/saloni-1.jpg",
+    alt: "Saloni Didi",
+    reverse: false,
+    message: `You were never just an elder sister to me… In so many moments, you cared for me like a second mother. The way you always checked on me, supported me, understood me, and stood by my side — those are things I will never forget. No matter how busy life gets, you still make sure the people you love feel cared for. That warmth, that patience, and that selfless love is what makes you so special.`,
+  },
 ];
 
 export const galleryItems = [

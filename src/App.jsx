@@ -15,6 +15,7 @@ import { DikshaPage } from "./pages/DikshaPage";
 import { AarchiPage } from "./pages/AarchiPage";
 import { SarikaPage } from "./pages/SarikaPage";
 import { KantaPage } from "./pages/KantaPage";
+import { SaloniPage } from "./pages/SaloniPage";
 
 function AppContent() {
   const [theme, setTheme] = useState(() => localStorage.getItem("md-theme") || "light");
@@ -60,6 +61,7 @@ function AppContent() {
               <Route path="/aarchi" element={<AarchiPage />} />
               <Route path="/sarika" element={<SarikaPage />} />
               <Route path="/kanta" element={<KantaPage />} />
+              <Route path="/saloni" element={<SaloniPage />} />
             </Routes>
           </main>
           <Footer />
